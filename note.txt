@@ -1,0 +1,30 @@
+npm i -D typescript
+
+
+check version: npx tsc --version
+
+
+typecript initialize: npx tsc --init
+
+
+- Basic tsconfig setup:
+{
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "nodenext",
+    "rootDir": "./scr",
+    "outDir": "./dist",
+    "strict": true
+  }
+}
+
+
+- Script
+"scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+},
+
+
+Type inferrence: declare a variable and store a value then typescript autometically detect the type.
