@@ -28,3 +28,7 @@ typecript initialize: npx tsc --init
 
 
 Type inferrence: declare a variable and store a value then typescript autometically detect the type.
+
+
+## Setup a project:
+bun install ts-node ts-node-dev tsc-alias tsconfig-paths
