@@ -32,3 +32,8 @@ Type inferrence: declare a variable and store a value then typescript autometica
 
 ## Setup a project:
 bun install ts-node ts-node-dev tsc-alias tsconfig-paths
+
+
+## Express project
+bun add express
+bun add -d @types/express

@@ -1,0 +1,66 @@
+TypeScript Learning Roadmap
+
+Already covered:
+- Primitive types and type inference
+- Arrays, tuples, enums
+- Objects and type aliases
+- Functions and return types
+- Union and intersection types
+- Literal unions
+
+Next topics (learn in this order):
+
+1. Object typing
+- interface vs type
+- Optional properties: property?: string
+- readonly properties
+- null and undefined
+
+2. Safe unknown data
+- unknown vs any (avoid any when possible)
+- Type narrowing with typeof, in, instanceof
+- Custom type guards
+- Discriminated unions and exhaustive checks
+
+3. Generics
+- Generic functions: function firstItem<T>(items: T[]): T | undefined
+- Generic types: type ApiResult<T> = { data: T; message: string }
+- Generic constraints: <T extends { id: number }>
+
+4. Useful type operators
+- keyof
+- typeof
+- Indexed access types: User["name"]
+- Utility types: Pick, Omit, Partial, Required, Record
+- Later: mapped types, conditional types, template literal types
+
+5. Modules and project setup
+- Named and default exports
+- Import aliases, e.g. @src/app
+- Prefer Node built-in imports like: import http from "node:http"
+- Understand tsconfig.json and keep strict: true
+
+6. Async TypeScript
+- Promise<T>
+- async/await return types
+- Error handling with unknown
+
+7. Express with TypeScript
+- Type route params, query strings, request bodies, and responses
+- Organize code into routes, controllers, services, and types
+- Use Zod to validate request data at runtime
+- Remember: TypeScript types do not validate external data at runtime
+
+8. Developer habits
+- Type function/API boundaries; let local values infer where clear
+- Avoid unnecessary `as` assertions
+- Avoid any unless there is a strong reason
+- Run `tsc --noEmit` for type checking
+- Add ESLint, Prettier, and tests
+
+Practice project:
+Build a typed Express CRUD API for users.
+- Create/read/update/delete users
+- Start with an in-memory array
+- Add typed API responses with ApiResult<T>
+- Add validation and error handling
